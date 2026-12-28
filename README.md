@@ -21,6 +21,11 @@ An exploratory data analysis of 21,390 apparel products investigating how colour
 3. Analysed colour distributions across years, genders, seasons and clothing types using SQL.
 4. Developed an Excel dashboard with six visualisations.
 
+## Colour Classification
+Classic Neutrals: Black, White, Grey, Charcoal, Grey Melange, Off White and Navy Blue.
+Warm Neutrals: Beige, Cream, Brown, Tan, Taupe, Nude, Skin, Khaki, Coffee Brown and Mushroom Brown.
+Non-Neutrals: All remaining colours.
+
 ## Key Findings
 - Neutral colours account for 49.8% of apparel listings.
 - Warm neutrals represent only 6.1% of the dataset.
